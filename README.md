@@ -83,3 +83,7 @@ IV. Common good stock market: Business activity of the platform and a means for 
 V. Reputation based for fair economic distribution: Every member of a project gets a yearly surplus distribution based on their contribution to each project (reputation score).
 
 Check the available bounties here: https://rinkeby.aragon.org/#/openliquid
+
+## Guides
+
+- [Aragon CLI DAICO Course](docs/aragon-cli-daico-course.md): beginner-oriented training outline for setting up a legacy Aragon DAO with Open Enterprise apps and planning a continuous fundraising configuration.
